@@ -1,15 +1,14 @@
-index.html
+profile.html
 html
 Salin
 Edit
-  Home - Kampanye BESt
-    Kampanye Ketua & Wakil Ketua BESt
-      Home
-      Profil
-      Visi & Misi
-      Program
-      Kontak
-    Siap memimpin dengan hati, iman, dan wawasan untuk santri masa depan!
-    Selamat Datang di Kampanye BESt
-    Maria Mushaddiq al-Arif & Nabila Az-Zahra siap memimpin dengan semangat dan dedikasi untuk kemajuan Badan Eksekutif Santri.
-    Jelajahi halaman ini untuk mengenal lebih dekat profil, visi misi, program unggulan, dan cara menghubungi kami.
+  Profil Kandidat - BESt
+    Profil Kandidat Ketua & Wakil Ketua BESt
+    Maria Mushaddiq al-Arif — Calon Ketua BESt
+    Deskripsi: Aktif, inspiratif, dan penuh semangat kepemimpinan. Siap membawa BESt menjadi organisasi yang lebih bermakna dan berdampak positif untuk semua santri.
+    Email: 24072020@siswa.spidi.sch.id
+    Instagram: @mariaalarif
+    Nabila Az-Zahra — Calon Wakil Ketua BESt
+    Deskripsi: Lembut, bijak, dan komunikatif. Hadir untuk mendampingi dan memperkuat hubungan antar santri melalui program yang menyatukan hati dan visi.
+    Email: 24072024@siswa.spidi.sch.id
+    Instagram: @na.bielav
